@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacts App</title>
+<link rel="stylesheet" href="contacts.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="light">
+
+
+<div id="app">
+<header class="header">
+<h1>Contacts</h1>
+<button id="themeToggle">☀️</button>
+</header>
+
+
+<div class="search-bar">
+<input type="text" id="searchInput" placeholder="Search contacts...">
+</div>
+
+
+<div id="contactList"></div>
+
+
+<button id="addBtn">+</button>
+
+
+<!-- Toast -->
+<div id="toast"></div>
+
+
+<!-- Screens -->
+<div id="detailsScreen" class="screen hidden"></div>
+<div id="addScreen" class="screen hidden"></div>
+<div id="messageScreen" class="screen hidden"></div>
+
+
+<script src="contacts.js"></script>
+</div>
+</body>
+</html>
